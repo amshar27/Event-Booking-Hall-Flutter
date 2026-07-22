@@ -103,6 +103,3 @@ Password: admin123
 flutter test
 ```
 
-## License
-
-No license has been specified for this project yet.
